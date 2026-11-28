@@ -1,6 +1,6 @@
 """Still images that go with the teaser Reel.
 
-  python make_stills.py     -> ../../exports/teaser/  (rendered at 2x)
+  python make_stills.py [names]  -> ../../exports/teaser/  (rendered at 2x; names e.g. Carousel-6)
 
   Carousel-1..6 (4:5)  the same story as a swipeable post: hook, the four clues, the question.
                        Slide 1 also works on its own as a single teaser post.
@@ -64,7 +64,7 @@ def logbook(art, n, H):
 <div class="ruqaa" style="top:{H-150}px;font-size:62px;color:#7A4A22">{'ركّزوا مليح… وخمّنوا وين!' if n < 4 else 'آخر تلميح… اسحبوا!'}</div>'''
     return head + pile(art, n, 0, -290, .88)
 
-def build():
+def build(only=None):
     BUILD.mkdir(exist_ok=True)
     art = {'photo': T.photo_palms(), 'dates': T.clue_dates(), 'bricks': T.clue_bricks(), 'chott': T.clue_chott()}
     pages = {}
@@ -86,7 +86,7 @@ def build():
 <div style="position:absolute;top:1000px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:16px;background:{C['cream']};color:{C['night']};font-weight:800;font-size:50px;padding:16px 44px 20px;border-radius:999px;white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,.35)">
   <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="{C['night']}" stroke-width="2.2" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z"/></svg>
   اكتبوها في الكومنتار</div>
-<div style="position:absolute;top:1150px;left:0;right:0;text-align:center;font-family:'Reem Kufi';font-weight:700;font-size:40px;color:{C['sand']}">مخيم الشتاء · 12 · 13 · 14 ديسمبر 2026 · فوج هيبون</div>
+<div style="position:absolute;top:1150px;left:0;right:0;text-align:center;font-family:'Reem Kufi';font-weight:700;font-size:40px;color:{C['sand']}">مخيم الشتاء · فوج هيبون</div>
 <div class="frieze" style="height:56px;background-size:auto 56px"></div>''')
     # story with room for the quiz sticker
     pages['Story-Quiz'] = (1080, 1920, T.end_sky('s') + f'''
@@ -99,6 +99,7 @@ def build():
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=CHROME, args=['--force-color-profile=srgb'])
         for name, (W, H, inner) in pages.items():
+            if only and name not in only: continue
             f = BUILD / f'still-{name}.html'
             f.write_text(doc(W, H, inner, name), encoding='utf-8')
             pg = b.new_page(viewport={'width': W, 'height': H}, device_scale_factor=2)
@@ -110,4 +111,5 @@ def build():
         b.close()
 
 if __name__ == '__main__':
-    build()
+    import sys
+    build(set(sys.argv[1:]) or None)   # e.g. python make_stills.py Carousel-6
