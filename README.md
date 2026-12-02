@@ -6,7 +6,7 @@ Poster version 2 tells the camp as a story: «كان يا مكان… في شت�
 
 | | |
 | --- | --- |
-| **When** | 12 · 13 · 14 ديسمبر 2026 (Saturday → Monday) |
+| **When** | 13 · 14 · 15 · 16 ديسمبر 2026 (Sunday → Wednesday) · 4 days, 3 nights; day 4 is the trip home |
 | **Where** | دقاش، توزر — Camping / Espace Badi, Degache oasis |
 | **Who** | فتية وفتيات, 12 to 17 years old |
 | **Price** | 100 د for members (المنخرطين) · 120 د for non-members (لغير المنخرطين) |

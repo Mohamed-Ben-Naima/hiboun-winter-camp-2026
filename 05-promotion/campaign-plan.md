@@ -14,8 +14,8 @@ Channels: the group's Facebook page, parents' WhatsApp groups and WhatsApp statu
 | 26–30 Nov | «ماذا ينتظرك في دقاش؟» carousel: the arch, brick, dates, palm weaving, the chott, desert animals (fennec, dromedary) | Feed carousel 1080 × 1350 |
 | 1–4 Dec | Parents' FAQ: supervision, transport, what to bring (warm layers: nights near 7°C, sleeping bag, torch, water bottle) | Feed + story |
 | 2–4 Dec | «من هو عبد المجيد عطية؟» and «من هي بشيرة بن مراد؟» — one post each about the units' namesakes | Feed carousel |
-| 5–11 Dec | Countdown every day, 7 → 1 («بقي على بداية الحكاية»; the last two read 48 and 24 hours) | Countdown story |
-| 12–14 Dec | Live stories from the camp (consent rules above); one short recap each night | Story + reel |
+| 6–12 Dec | Countdown every day, 7 → 1 («بقي على بداية الحكاية»; the last two read 48 and 24 hours) | Countdown story |
+| 13–16 Dec | Live stories from the camp (consent rules above); one short recap each night | Story + reel |
 | 15–20 Dec | After-movie 30–45s + thank-you post + «نلتقي في المخيم القادم» | Reel 9:16 + 16:9 |
 
 Short vertical videos, countdowns and behind-the-scenes clips are what fills camps today; a poster has to read in seconds and work across feed, story and print with small changes. That is why every format here shares one anatomy.
@@ -46,7 +46,7 @@ Captions:
 
 - **Teaser:** «من البحر… لوين؟ 🤔 أربعة تلميحات… والي يعرفها يكتبها في الكومنتار 👇 الجواب الإثنين. #فوج_هيبون #الكشافة_التونسية #المهدية #مخيم_الشتاء»
 - **Carousel:** «اسحبوا… أربعة تلميحات من كرّاس الرحلة. عرفتوها؟ 👇»
-- **Reveal:** «الجواب: دقاش، توزر 🌴 من البحر… إلى النخيل. 12 · 13 · 14 ديسمبر — فتية وفتيات من 12 إلى 17 سنة. 100 د للمنخرطين · 120 د لغير المنخرطين. للتسجيل والاستفسار: 22 882 867. شكون عرفها من الأول؟»
+- **Reveal:** «الجواب: دقاش، توزر 🌴 من البحر… إلى النخيل. 13 · 14 · 15 · 16 ديسمبر، 4 أيام و3 ليالي — فتية وفتيات من 12 إلى 17 سنة. 100 د للمنخرطين · 120 د لغير المنخرطين. للتسجيل والاستفسار: 22 882 867. شكون عرفها من الأول؟»
 
 ## Djerid reference sheet (for posts and reels)
 
@@ -61,14 +61,14 @@ Captions:
 - [ ] Launch post pinned on the Facebook page, with the poster as the first image and the phone number in the first line of the caption.
 - [ ] Same poster in every parents' WhatsApp group; story version as WhatsApp status the same evening.
 - [ ] A4 poster printed and put up at the group's headquarters and partner schools (`WinterCamp-Degache-Print-A4.pdf`, print without scaling).
-- [ ] Countdown story each day from 5 December: `04-designs/exports/countdown/WinterCamp-Countdown-7.jpg` → `-1.jpg` (the last two show 48 and 24 hours).
+- [ ] Countdown story each day from 6 December (7 on the 6th, 1 on the 12th): `04-designs/exports/countdown/WinterCamp-Countdown-7.jpg` → `-1.jpg` (the last two show 48 and 24 hours).
 - [ ] Every caption ends with «للتسجيل والاستفسار: 22 882 867» (not the teaser's, which keeps the secret until the reveal).
 - [ ] Teaser Reel + quiz story posted; every guess answered within the first hour; reveal two days later.
 - [ ] Before posting any camp photo or video: no recognisable child without consent (see `02-photos/README.md`).
 
 ## Caption starters (story voice)
 
-- Launch: «كان يا مكان… في شتاء 2026، كشافة ومرشدات فوج هيبون تركوا بحر المهدية وتبعوا النخيل إلى واحة دقاش. ثلاثة أيام، ثلاثة فصول: نرحل، نكتشف، نعود. 12، 13 و14 ديسمبر — فتية وفتيات من 12 إلى 17 سنة. كونوا جزءًا من الحكاية: 22 882 867»
+- Launch: «كان يا مكان… في شتاء 2026، كشافة ومرشدات فوج هيبون تركوا بحر المهدية وتبعوا النخيل إلى واحة دقاش. أربعة أيام وثلاث ليالي، ثلاثة فصول: نرحل، نكتشف، نعود. 13، 14، 15 و16 ديسمبر — فتية وفتيات من 12 إلى 17 سنة. كونوا جزءًا من الحكاية: 22 882 867»
 - Carousel: «الفصل الثاني: نكتشف. طوب الجريد، دقلة النور، خيام من سعف النخيل، وسماء مليئة بالنجوم.»
 - FAQ: «ماذا نحمل في حقيبة الحكاية؟ ملابس دافئة (الليل قريب من 7 درجات)، كيس نوم، مصباح، قارورة ماء.»
 - Countdown: «بقي على بداية الحكاية … أيام. هل سجّلت؟»
