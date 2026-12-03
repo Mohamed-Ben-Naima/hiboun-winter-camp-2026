@@ -20,7 +20,8 @@ Poster version 2 tells the camp as a story: «كان يا مكان… في شت�
                    graded/ (used in the designs), rejected/, private/ (local only)
 03-identity/       the visual identity: brand book, tokens.json, logos/ (group seal + unit badges),
                    motifs (brick, palms, stars), campaign marks (seal, title lockup), fonts with their licences
-04-designs/        exports/ ready to post and print (teaser/ = the «من البحر… لوين؟» Reels, carousel, quiz story)
+04-designs/        exports/ ready to post and print, dates 13–16 Dec (teaser/ = the «من البحر… لوين؟» Reels, carousel, quiz story;
+                   old-dates_12-14-dec/ = the earlier versions with 12–14 Dec, kept for reference)
                    source/ scripts that rebuild the posters · teaser/ the teaser's story and scripts
 05-promotion/      campaign calendar 24 Nov → 14 Dec, the teaser plan, posting checklist, Djerid content ideas
 ```
