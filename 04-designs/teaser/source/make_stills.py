@@ -1,6 +1,6 @@
 """Still images that go with the teaser Reel.
 
-  python make_stills.py [names]  -> ../../exports/teaser/  (rendered at 2x; names e.g. Carousel-6)
+  python make_stills.py [names]  -> ../../exports/NEW_13-16-dec/3-teaser/  (rendered at 2x; names e.g. Carousel-6)
 
   Carousel-1..6 (4:5)  the same story as a swipeable post: hook, the four clues, the question.
                        Slide 1 also works on its own as a single teaser post.
@@ -13,7 +13,7 @@ import make_teaser as T
 
 HERE = Path(__file__).resolve().parent
 BUILD = HERE / '_build'
-OUT = HERE.parents[1] / 'exports' / 'teaser'
+OUT = HERE.parents[1] / 'exports' / 'NEW_13-16-dec' / '3-teaser'   # no dates on these, so no date in the names
 CHROME = os.environ.get('CHROME', '/usr/bin/google-chrome')
 C, x3d = T.C, T.x3d
 L = '../../../../03-identity/logos/'

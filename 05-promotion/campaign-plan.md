@@ -1,6 +1,6 @@
 # 05 · Promotion — campaign plan
 
-Channels: the group's Facebook page, parents' WhatsApp groups and WhatsApp status, Mahdia community Facebook groups, Instagram, TikTok. Files to post are in `04-designs/exports/`.
+Channels: the group's Facebook page, parents' WhatsApp groups and WhatsApp status, Mahdia community Facebook groups, Instagram, TikTok. Files to post are in `04-designs/exports/NEW_13-16-dec/` (never the `OLD_12-14-dec/` folder).
 
 ## Calendar (24 November → 14 December 2026)
 
@@ -22,10 +22,10 @@ Short vertical videos, countdowns and behind-the-scenes clips are what fills cam
 
 ## Teaser «من البحر… لوين؟» (28 → 30 November)
 
-Files: `04-designs/exports/teaser/` (how it was made: `04-designs/teaser/README.md`). The teaser asks the question and the reveal answers it with the poster's tagline, «من البحر… إلى النخيل». If the poster is already out, the teaser still works as a game: followers who saw it answer fast, and those comments push the Reel to more people.
+Files: `04-designs/exports/NEW_13-16-dec/3-teaser/` (how it was made: `04-designs/teaser/README.md`). The teaser asks the question and the reveal answers it with the poster's tagline, «من البحر… إلى النخيل». If the poster is already out, the teaser still works as a game: followers who saw it answer fast, and those comments push the Reel to more people.
 
 1. **Day 1, evening** (check the page's Insights for when followers are online):
-   - Post `WinterCamp-Teaser-Reel-9x16.mp4` as a Reel, with the cover on the first frame.
+   - Post `WinterCamp-Teaser-Reel-9x16_13-16dec.mp4` as a Reel, with the cover on the first frame.
    - Tag Mahdia as the location, not Tozeur, which would give the answer away.
    - Share it to the story and the parents' WhatsApp status the same evening.
 2. **Same evening, story:** post `WinterCamp-Teaser-Story-Quiz-9x16.jpg` with Instagram's **Quiz** sticker in the empty band under the clues.
@@ -36,7 +36,7 @@ Files: `04-designs/exports/teaser/` (how it was made: `04-designs/teaser/README.
    - Quick replies count: Instagram looks at how fast comments and sends come in.
 4. **Day 2:** the carousel (`Carousel-1…6`) in the feed for people who prefer to swipe. Slide 1 also works alone as a single post.
 5. **Day 3, evening:**
-   - Post `WinterCamp-Reveal-Reel-9x16.mp4`, tagging Degache or Tozeur as the location.
+   - Post `WinterCamp-Reveal-Reel-9x16_13-16dec.mp4`, tagging Degache or Tozeur as the location.
    - In story, show the quiz result («كم واحد عرفها؟») and thank the first person who got it right.
    - Then go back to the normal plan (FAQ, namesakes, countdown).
 
@@ -60,8 +60,8 @@ Captions:
 
 - [ ] Launch post pinned on the Facebook page, with the poster as the first image and the phone number in the first line of the caption.
 - [ ] Same poster in every parents' WhatsApp group; story version as WhatsApp status the same evening.
-- [ ] A4 poster printed and put up at the group's headquarters and partner schools (`WinterCamp-Degache-Print-A4.pdf`, print without scaling).
-- [ ] Countdown story each day from 6 December (7 on the 6th, 1 on the 12th): `04-designs/exports/countdown/WinterCamp-Countdown-7.jpg` → `-1.jpg` (the last two show 48 and 24 hours).
+- [ ] A4 poster printed and put up at the group's headquarters and partner schools (`1-posters/WinterCamp-Degache-Print-A4_13-16dec.pdf`, print without scaling).
+- [ ] Countdown story each day from 6 December (7 on the 6th, 1 on the 12th): `04-designs/exports/NEW_13-16-dec/2-countdown/WinterCamp-Countdown-7_13-16dec.jpg` → `-1_13-16dec.jpg` (the last two show 48 and 24 hours).
 - [ ] Every caption ends with «للتسجيل والاستفسار: 22 882 867» (not the teaser's, which keeps the secret until the reveal).
 - [ ] Teaser Reel + quiz story posted; every guess answered within the first hour; reveal two days later.
 - [ ] Before posting any camp photo or video: no recognisable child without consent (see `02-photos/README.md`).

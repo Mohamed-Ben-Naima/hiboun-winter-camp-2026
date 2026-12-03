@@ -1,7 +1,7 @@
 """Film the teaser page into Reels.
 
   python render.py check [t1 t2 ...]   key frames -> _build/check/
-  python render.py                     both variants -> ../../exports/teaser/
+  python render.py                     both variants -> ../../exports/NEW_13-16-dec/3-teaser/
   python render.py teaser|reveal       one variant
 
 One encoded file per scene (same size, rate and encoder), joined with the concat demuxer,
@@ -14,7 +14,8 @@ from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).resolve().parent
 BUILD = HERE / '_build'
-OUT = HERE.parents[1] / 'exports' / 'teaser'
+OUT = HERE.parents[1] / 'exports' / 'NEW_13-16-dec' / '3-teaser'   # with export.py's RELEASE
+TAG = '_13-16dec'                                                   # the camp dates, in every Reel's name
 CHROME = os.environ.get('CHROME', '/usr/bin/google-chrome')
 FPS = 30
 ENC = ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(FPS)]
@@ -70,18 +71,18 @@ def render(variant, only=None):
         b.close()
     lst = tmp / 'list.txt'
     lst.write_text(''.join(f"file '{f.name}'\n" for f in files))
-    silent = OUT / f'WinterCamp-{NAMES[variant]}-9x16-silent.mp4'
+    silent = OUT / f'WinterCamp-{NAMES[variant]}-9x16-silent{TAG}.mp4'
     part = silent.with_suffix('.part.mp4')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', str(lst), '-c', 'copy', '-movflags', '+faststart', str(part)], check=True)
     part.rename(silent)
     mux(variant)
 
 def mux(variant):
-    silent = OUT / f'WinterCamp-{NAMES[variant]}-9x16-silent.mp4'
+    silent = OUT / f'WinterCamp-{NAMES[variant]}-9x16-silent{TAG}.mp4'
     wav = BUILD / f'sound-{variant}.wav'
     if not wav.exists():
         subprocess.run([sys.executable, str(HERE / 'sound.py'), variant], check=True)
-    final = OUT / f'WinterCamp-{NAMES[variant]}-9x16.mp4'
+    final = OUT / f'WinterCamp-{NAMES[variant]}-9x16{TAG}.mp4'
     part = final.with_suffix('.part.mp4')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(silent), '-i', str(wav), '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                     '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', str(part)], check=True)

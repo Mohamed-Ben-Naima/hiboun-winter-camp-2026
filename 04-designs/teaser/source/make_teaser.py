@@ -5,7 +5,7 @@ from the time alone, so any frame can be checked or re-rendered on its own.
 
   python make_teaser.py            -> _build/teaser.html
   python render.py check           -> _build/check/*.jpg (key frames)
-  python render.py                 -> ../../exports/teaser/*.mp4
+  python render.py                 -> ../../exports/NEW_13-16-dec/3-teaser/*.mp4
 
 Story (teaser, 15.5 s, loops):
   0.0  Hook     night sea at Mahdia, the lighthouse turning. «من البحر…» then «لوين؟» slams in.
