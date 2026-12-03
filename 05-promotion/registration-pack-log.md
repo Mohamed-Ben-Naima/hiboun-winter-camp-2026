@@ -33,6 +33,8 @@ What was done for the registration push, step by step, with sources and licences
 | 3 Dec 15:40 | Made the QR code reproducible (`make_qr.py`), checked it scans on the feed post, the story, carousel slides 4 and 5, the A4 at 200 dpi and a frame of the Reel. Exported it alone as `WinterCamp-Registration-QR-form.png`. |
 | 3 Dec ≈15:45 | Tried to read the authors of the 4 clips whose author I didn't have; Pexels showed the bot check again. Credit is not required by the licence, so I left "see the page" for those instead of asking you to tick it again. |
 | 3 Dec ≈15:50 | Repository: `02-photos/footage/` kept out of git except `SOURCES.md` (the licence forbids passing on unaltered clips, and the repository is public); build folder ignored; READMEs for `04-designs/registration/` and the exports; «Registration push» section with schedule, captions and replies in `campaign-plan.md`. |
+| 3 Dec ≈15:55 | Committed and pushed to GitHub (`7c616c5`). On the PC: deletion allowed in the project folder for git's lock files (you approved), then pulled to `7c616c5`. Nothing else deleted. |
+| 3 Dec ≈16:00 | Canvas: new first page «جديد · التسجيل — سجّل توّا! (13–16 ديسمبر)» with the Reel (a lighter 8 MB copy for viewing), story, feed post, A4 and carousel 1–5; the canvas now opens on it. Project notes updated. |
 
 ## Files made
 
