@@ -35,6 +35,9 @@ What was done for the registration push, step by step, with sources and licences
 | 3 Dec ≈15:50 | Repository: `02-photos/footage/` kept out of git except `SOURCES.md` (the licence forbids passing on unaltered clips, and the repository is public); build folder ignored; READMEs for `04-designs/registration/` and the exports; «Registration push» section with schedule, captions and replies in `campaign-plan.md`. |
 | 3 Dec ≈15:55 | Committed and pushed to GitHub (`7c616c5`). On the PC: deletion allowed in the project folder for git's lock files (you approved), then pulled to `7c616c5`. Nothing else deleted. |
 | 3 Dec ≈16:00 | Canvas: new first page «جديد · التسجيل — سجّل توّا! (13–16 ديسمبر)» with the Reel (a lighter 8 MB copy for viewing), story, feed post, A4 and carousel 1–5; the canvas now opens on it. Project notes updated. |
+| 3 Dec 16:00 | Google Drive, folder «Hiboun» → `exports` (the Drive connector here cannot search or upload, so this was done in the built-in browser, signed in as you). It held the old 12–14 December files from 24 and 28 November. Made `OLD_12-14-dec` and moved them in unchanged: `teaser/`, `countdown/` and the four poster files. The OLD folder is inside the same shared `exports` folder, so the same people still have access. |
+| 3 Dec 16:01–16:08 | Made `NEW_13-16-dec` with `1-posters`, `2-countdown`, `3-teaser`, `4-registration`, and uploaded the two READMEs, 4 posters, 7 countdown stories and the 11 teaser files from GitHub (24 files). |
+| 3 Dec ≈16:06 | The upload into `4-registration` was stopped by the safety check, because my method replaced Drive's file picker. I put the page back to normal and did not try another way. `4-registration` is still empty: the 11 files have to be dragged in from the PC. |
 
 ## Files made
 
