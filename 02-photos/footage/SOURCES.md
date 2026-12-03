@@ -17,7 +17,7 @@ That last rule is why the clips themselves are **not in git** (the repository is
 ```
 02-photos/footage/
 ├── originals/   the downloads, renamed  pexels-<id>_<what-it-shows>_<resolution>.mp4
-├── work/        vertical 1216 × 2160 working copies
+├── work/        vertical 1216 × 2160 working copies (9 of the clips)
 ├── cut/         the exact seconds the Reel uses (NN_<shot>.mp4, a few MB each)
 ├── stills/      full-resolution frames used as poster backgrounds
 └── _ident.jpg   contact sheet of all the clips
