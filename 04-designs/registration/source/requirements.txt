@@ -1,0 +1,2 @@
+-r ../../teaser/source/requirements.txt
+qrcode>=7.4

@@ -14,6 +14,7 @@ Channels: the group's Facebook page, parents' WhatsApp groups and WhatsApp statu
 | 26–30 Nov | «ماذا ينتظرك في دقاش؟» carousel: the arch, brick, dates, palm weaving, the chott, desert animals (fennec, dromedary) | Feed carousel 1080 × 1350 |
 | 1–4 Dec | Parents' FAQ: supervision, transport, what to bring (warm layers: nights near 7°C, sleeping bag, torch, water bottle) | Feed + story |
 | 2–4 Dec | «من هو عبد المجيد عطية؟» and «من هي بشيرة بن مراد؟» — one post each about the units' namesakes | Feed carousel |
+| 3–12 Dec | **Registration push** «سجّل توّا!»: Reel, feed post, carousel, story with the link, A4 with QR (see the section below) | Reel + feed + story + print |
 | 6–12 Dec | Countdown every day, 7 → 1 («بقي على بداية الحكاية»; the last two read 48 and 24 hours) | Countdown story |
 | 13–16 Dec | Live stories from the camp (consent rules above); one short recap each night | Story + reel |
 | 15–20 Dec | After-movie 30–45s + thank-you post + «نلتقي في المخيم القادم» | Reel 9:16 + 16:9 |
@@ -48,6 +49,47 @@ Captions:
 - **Carousel:** «اسحبوا… أربعة تلميحات من كرّاس الرحلة. عرفتوها؟ 👇»
 - **Reveal:** «الجواب: دقاش، توزر 🌴 من البحر… إلى النخيل. 13 · 14 · 15 · 16 ديسمبر، 4 أيام و3 ليالي — فتية وفتيات من 12 إلى 17 سنة. 100 د للمنخرطين · 120 د لغير المنخرطين. للتسجيل والاستفسار: 22 882 867. شكون عرفها من الأول؟»
 
+## Registration push «سجّل توّا!» (3 → 12 December)
+
+Files: `04-designs/exports/NEW_13-16-dec/4-registration/` (what each one is: `04-designs/registration/README.md`). Every piece ends on the form, the Facebook page, Instagram and the phone.
+
+- Form: https://docs.google.com/forms/d/e/1FAIpQLSeqvGUF8-jSKILEyUHz2Q5GE-tIob0drvqJNNzsG9LsQK7rUQ/viewform
+- Shorter link to paste everywhere: in Google Forms, **Send → link icon → "Shorten URL"** gives a `forms.gle/…` link. Only the form's owner can make it.
+
+**Before the first post (3 December):**
+
+- [ ] Instagram bio: put the form link in "Links", and end the bio with «✍️ التسجيل لمخيم الشتاء 👇».
+- [ ] Facebook page: set the action button to **Sign up** with the form link, so it shows under the cover on every visit.
+- [ ] Facebook is the main audience (about 1,400 followers, against 33 on Instagram), so every post goes on the Facebook page first. The Instagram account is new: post the same Reels there, the algorithm shows Reels to non-followers too.
+
+| When | What | Where |
+| --- | --- | --- |
+| 3 Dec, evening | The Reel `WinterCamp-Registration-Reel-9x16_13-16dec.mp4`, pinned. Then the story `…Story-9x16…` with a link sticker «سجّل هنا» in the empty band under the phone number. | FB page + IG (Reel), FB + IG story, WhatsApp status |
+| 4 Dec | Feed post `…Feed-4x5…` «التسجيل مفتوح», pinned in place of the launch poster. The same image + the WhatsApp message below in every parents' group. Print and put up the A4 `…Print-A4…pdf` (print at 100 %, the QR scans from paper). | FB + IG feed, WhatsApp groups, notice boards |
+| 5 Dec | Carousel `…Carousel-1…5…` (hook → the 4 days → all the info → how to register → QR). | FB + IG feed |
+| 6–12 Dec | The countdown stories already planned, each with the same link sticker. | story |
+| 7 Dec | Share the Reel in Mahdia community Facebook groups (as the page, with the caption below). | FB groups |
+| 9 Dec | Story: carousel slide 4 «كيفاش تسجّل؟» with the link sticker; the Reel again as a story. | story |
+| 10–11 Dec | Reminder story + WhatsApp status. Say «البلايص محدودة» only if it is true, with the real number left if you can. | story, WhatsApp |
+| 12 Dec | Last call, only if registration really closes that day. The form gives no deadline: decide one with the leaders and add it to the form's description. | story, WhatsApp |
+
+Captions (Facebook links are clickable in posts; Instagram captions are not, so they point to the bio):
+
+- **Reel, Facebook:** «POV: عطلة الشتاء… في الجريد 🌴🐪 مخيم الشتاء لكشافة ومرشدات فوج هيبون: من 13 إلى 16 ديسمبر في دقاش، توزر. 4 أيام و3 ليالي، فتية وفتيات من 12 إلى 17 سنة. 100 د للمنخرطين · 120 د لغير المنخرطين. ✍️ التسجيل هنا: <link> 📞 للاستفسار: 22 882 867»
+- **Reel, Instagram:** the same, with «✍️ رابط التسجيل في البايو» instead of the link, then «#فوج_هيبون #الكشافة_التونسية #المهدية #توزر #دقاش #مخيم_الشتاء».
+- **Feed post:** «التسجيل مفتوح ✍️ بلاصتك في الحكاية تستنّى فيك… امسح الـQR ولا اضغط على الرابط: <link> · 22 882 867»
+- **Carousel:** «اسحبوا 👉 كل ما تحب تعرفو على مخيم الشتاء، والتسجيل في آخر صورة.»
+- **WhatsApp (parents):** «السلام عليكم 🌴 التسجيل في مخيم الشتاء لفوج هيبون مفتوح: من 13 إلى 16 ديسمبر في دقاش، توزر (4 أيام و3 ليالي، فتية وفتيات من 12 إلى 17 سنة). الاستمارة يعمّرها الولي مع ابنه/بنته: <link> · للاستفسار: 22 882 867»
+
+Replies (save them as Instagram quick replies and Facebook saved replies, and answer within the hour):
+
+- «بقداش؟» → «100 د للمنخرطين و120 د لغير المنخرطين. التسجيل هنا: <link>»
+- «شكون ينجم يشارك؟» → «فتية وفتيات من 12 إلى 17 سنة.»
+- «وقتاش ووين؟» → «من الأحد 13 إلى الأربعاء 16 ديسمبر، في دقاش ولاية توزر. الرجوع نهار 16.»
+- anything else → «كلّمونا على 22 882 867 ولا ابعثولنا ميساج هنا.»
+
+Why this mix: a Reel brings people who don't follow the page yet; the story link sticker and the bio link are the only tappable links on Instagram; the QR lets a parent register from a printed poster or from a status shown on another phone; and the same three end lines everywhere (form · Facebook/Instagram · phone) make the next step obvious.
+
 ## Djerid reference sheet (for posts and reels)
 
 - **Architecture**: Ouled el-Hadef's brick facades in Tozeur; patterns cast shade that cools the walls; bricks fired with palm fronds.
@@ -64,6 +106,7 @@ Captions:
 - [ ] Countdown story each day from 6 December (7 on the 6th, 1 on the 12th): `04-designs/exports/NEW_13-16-dec/2-countdown/WinterCamp-Countdown-7_13-16dec.jpg` → `-1_13-16dec.jpg` (the last two show 48 and 24 hours).
 - [ ] Every caption ends with «للتسجيل والاستفسار: 22 882 867» (not the teaser's, which keeps the secret until the reveal).
 - [ ] Teaser Reel + quiz story posted; every guess answered within the first hour; reveal two days later.
+- [ ] Registration: form link in the Instagram bio and on the Facebook page button; link sticker on every story from 3 December.
 - [ ] Before posting any camp photo or video: no recognisable child without consent (see `02-photos/README.md`).
 
 ## Caption starters (story voice)

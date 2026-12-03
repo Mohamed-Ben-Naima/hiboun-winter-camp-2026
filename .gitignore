@@ -1,9 +1,15 @@
 # photos where people can be recognised stay on the group PC only
 02-photos/private/
 
+# stock footage (Pexels): the licence forbids passing on unaltered copies, so the clips stay on
+# the group PC only. The list of clips and their links is kept.
+02-photos/footage/*
+!02-photos/footage/SOURCES.md
+
 # build output
 04-designs/source/_build/
 04-designs/teaser/source/_build/
+04-designs/registration/source/_build/
 __pycache__/
 *.pyc
 

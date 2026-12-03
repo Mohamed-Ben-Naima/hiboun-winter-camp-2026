@@ -8,5 +8,10 @@ Camp **13 · 14 · 15 · 16 December 2026**: Sunday to Wednesday, 4 days and 3 n
   - the teaser Reel and the reveal Reel; the `-silent` copies are for adding a song in Instagram;
   - the six carousel slides;
   - the quiz story.
+- `4-registration/` — «سجّل توّا!», everything that sends people to the registration form:
+  - the registration Reel (24 s, desert footage + facts + QR and links), with and without sound;
+  - feed post «التسجيل مفتوح», story «سجّل توّا!», carousel 1–5, A4 poster to print;
+  - `WinterCamp-Registration-QR-form.png`, the QR code of the form on its own.
+  What each file is for: `04-designs/registration/README.md`.
 
 The schedule and captions are in `05-promotion/campaign-plan.md`.
