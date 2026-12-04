@@ -1,5 +1,5 @@
 """Renders the layouts from build.py into finished files with headless Chrome (Playwright):
-04-designs/exports/NEW_13-15-dec/  1-posters/: feed 4:5 and story 9:16 JPGs at 2x, the 16:9 video card, the A4 print PDF;
+04-designs/exports/NEW_13-16-dec_v4/  1-posters/: feed 4:5 and story 9:16 JPGs at 2x, the 16:9 video card, the A4 print PDF;
                      2-countdown/: stories for 7 → 1 days (1 and 2 days show 24 / 48 hours);
                      every name ends with the camp dates (TAG). For new dates change RELEASE and TAG
                      and move the previous folder to OLD_<dates>.
@@ -14,7 +14,7 @@ import build
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 B = HERE / '_build'
-RELEASE, TAG = 'NEW_13-15-dec', '_13-15dec'
+RELEASE, TAG = 'NEW_13-16-dec_v4', '_13-16dec-v4'
 EXP = ROOT / '04-designs' / 'exports' / RELEASE
 POST, CD = EXP / '1-posters', EXP / '2-countdown'
 CAMP = ROOT / '03-identity' / 'campaign'

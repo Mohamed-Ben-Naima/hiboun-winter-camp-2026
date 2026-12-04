@@ -2,7 +2,7 @@
 
   python prep_clips.py              # footage -> graded-ready frames (once, or when clips change)
   python make_reel.py check [t…]    # key frames -> _build/reel-check/
-  python make_reel.py               # -> ../../exports/NEW_13-15-dec/4-registration/WinterCamp-Registration-Reel-9x16_13-15dec.mp4 (+ -silent)
+  python make_reel.py               # -> ../../exports/NEW_13-16-dec_v4/4-registration/WinterCamp-Registration-Reel-9x16_13-16dec-v4.mp4 (+ -silent)
 
 The page (_build/reel.html) draws any moment from its time alone: seek(t) picks the clip and the
 frame, applies the grade and the push-in, the cut transitions (whip and flash), and the titles.
@@ -25,7 +25,7 @@ def page():
     segs = [dict(slot=s, t0=a, t1=b, text=tx, kind=k, dir=f'frames/{i:02d}_{s}', n=round((b - a) * FPS)) for i, (s, a, b, tx, k) in enumerate(SEGMENTS)]
     css = (R.ROOT / '04-designs/teaser/source/teaser.css').read_text(encoding='utf-8').replace('{F}', R.F)
     WM, HM = round(W * MARGIN / 2) * 2, round(H * MARGIN / 2) * 2
-    info = [('cal', 'من 13 إلى 15 ديسمبر'), ('moon', '3 أيام وليلتين'), ('pin', 'دقاش، توزر'), ('people', 'فتية وفتيات · 12–17 سنة')]
+    info = [('cal', 'من 13 إلى 16 ديسمبر'), ('moon', '4 أيام و3 ليالي'), ('pin', 'دقاش، توزر'), ('people', 'فتية وفتيات · 12–17 سنة')]
     ICON = {'cal': '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
             'moon': '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
             'pin': '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',

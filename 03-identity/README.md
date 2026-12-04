@@ -34,7 +34,7 @@ Since 24 November 2026 every piece tells the camp as a short tale, like a page o
 3. **The departure** — Mahdia: the Cap Afrique lighthouse with its beam, waves in `sea`, a small amber starfish on the shore (for «نجمة البحر الصغير»). Label «المهدية» in Reem Kufi, `sea`.
 4. **The road** — a dotted scout trail from the sea to the oasis, its colour moving from `sea` to `amber`, with trail-sign chevrons (›) showing the way, as scouts mark a track.
 5. **The destination** — the Djerid arch with the camp photo, stamped with the camp seal like a passport stamp. Title «مخيم الشتاء», tagline «من البحر إلى النخيل».
-6. **Three chapters**, one per day over the 3 days and 2 nights — الفصل الأول · الأحد 13 ديسمبر «نرحل» (from the sea of Mahdia to the oasis of Degache); الفصل الثاني · الإثنين 14 ديسمبر «نكتشف» (palms, brick, Djerid stars); الفصل الثالث · الثلاثاء 15 ديسمبر «نعود» (with stories and new friends). The trail runs through the three dots and ends on the scout trail sign «gone home» (a circle with a dot).
+6. **Three chapters** over the 4 days and 3 nights — الفصل الأول · الأحد 13 ديسمبر «نرحل» (from the sea of Mahdia to the oasis of Degache); الفصل الثاني · 14 و15 ديسمبر «نكتشف» (palms, brick, Djerid stars); الفصل الثالث · الأربعاء 16 ديسمبر «نعود» (with stories and new friends). The trail runs through the three dots and ends on the scout trail sign «gone home» (a circle with a dot).
 7. **The invitation** — «للتسجيل · كونوا جزءًا من الحكاية» in the call pill, then the prices.
 
 The countdown reads «بقي على بداية الحكاية». Version 1 (no logos, info row instead of chapters) stays on the canvas page «الإصدار 1» and in git (branch `archive/poster-v1`).
@@ -48,9 +48,9 @@ Three badges, in this order right to left: **فرقة عبد المجيد عطي
 - Warm, short, inviting; speak to the scout and reassure the parent. No exclamation marks in a row, no emoji on posters.
 - Always «فتية وفتيات» and «كشافة ومرشدات» (the unit includes girls).
 - Tunisian month names: جانفي، فيفري، مارس، أفريل، ماي، جوان، جويلية، أوت، سبتمبر، أكتوبر، نوفمبر، ديسمبر. Western digits (12، 2026).
-- Dates: «13 · 14 · 15 ديسمبر» on one line, the year and weekdays underneath («2026 · من الأحد إلى الثلاثاء»); say «3 أيام وليلتين» where there is room.
+- Dates: «13 · 14 · 15 · 16 ديسمبر» on one line, the year and weekdays underneath («2026 · من الأحد إلى الأربعاء»); say «4 أيام و3 ليالي» where there is room.
 - Prices: «100 د» for members (المنخرطين), «120 د» for non-members (لغير المنخرطين). Correct spelling: المنخرطين (ط, not ض).
-- Phone numbers are set inside `dir="ltr"` and grouped 2-3-3: **22 882 867**. In a right-to-left line without it the groups come out reversed.
+- Phone numbers are set inside `dir="ltr"` and grouped 2-3-3: **22 882 867** and **97 711 600**; with both, one per line where there is room, otherwise «22 882 867 · 97 711 600» on one unbreakable line. In a right-to-left line without it the groups come out reversed.
 - Tagline bank (Aref Ruqaa, one per piece): «بين النخيل والنجوم» (current) · «دفء الواحة في ليل الشتاء» · «نار، نخيل ونجوم» · «ليلة في الجريد».
 
 ## Colour

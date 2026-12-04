@@ -2,14 +2,14 @@
 
 A "guess where" teaser for the winter camp. It asks the question that poster v2's tagline answers: «من البحر… لوين؟» → «من البحر… إلى النخيل».
 
-Ready-to-post files are in `../exports/NEW_13-15-dec/3-teaser/` (versions with old dates are in `../exports/OLD_13-16-dec/3-teaser/` and `../exports/OLD_12-14-dec/3-teaser/`):
+Ready-to-post files are in `../exports/NEW_13-16-dec_v4/3-teaser/` (earlier versions are in the `../exports/OLD_…/3-teaser/` folders):
 
 | File | What it is | Use it for |
 | --- | --- | --- |
-| `WinterCamp-Teaser-Reel-9x16_13-15dec.mp4` | 15.5 s Reel with its own sound, loops | Instagram/Facebook Reel, TikTok, WhatsApp status |
-| `WinterCamp-Teaser-Reel-9x16-silent_13-15dec.mp4` | the same, no sound | when you add a trending song inside Instagram |
-| `WinterCamp-Reveal-Reel-9x16_13-15dec.mp4` | 17 s: the same clues, then the stamp «دقاش · توزر», prices and phone | the answer, about two days later |
-| `WinterCamp-Reveal-Reel-9x16-silent_13-15dec.mp4` | the same, no sound | as above |
+| `WinterCamp-Teaser-Reel-9x16_13-16dec-v4.mp4` | 15.5 s Reel with its own sound, loops | Instagram/Facebook Reel, TikTok, WhatsApp status |
+| `WinterCamp-Teaser-Reel-9x16-silent_13-16dec-v4.mp4` | the same, no sound | when you add a trending song inside Instagram |
+| `WinterCamp-Reveal-Reel-9x16_13-16dec-v4.mp4` | 17 s: the same clues, then the stamp «دقاش · توزر», prices and phone | the answer, about two days later |
+| `WinterCamp-Reveal-Reel-9x16-silent_13-16dec-v4.mp4` | the same, no sound | as above |
 | `WinterCamp-Teaser-Carousel-1…6-4x5.jpg` | the story as six swipeable slides (2160 × 2700) | a feed carousel; slide 1 also works alone |
 | `WinterCamp-Teaser-Story-Quiz-9x16.jpg` | «وين مخيمنا هالشتاء؟» with an empty band for the Quiz sticker | Instagram story |
 
@@ -46,7 +46,7 @@ From `source/`, after `pip install -r requirements.txt` and `playwright install 
 ```
 python make_teaser.py        # writes _build/teaser.html, the animated page
 python render.py check       # key frames as JPGs in _build/check/
-python render.py             # both Reels into ../exports/NEW_13-15-dec/3-teaser/
+python render.py             # both Reels into ../exports/NEW_13-16-dec_v4/3-teaser/
 python make_stills.py        # carousel + quiz story
 ```
 

@@ -1,7 +1,7 @@
 """Date correction poster «تعديل في التاريخ»: the camp is 13 · 14 · 15 December (3 days, 2 nights),
 not 13 → 16 as on the posters already shared.
 
-  python make_datefix.py   -> ../../exports/NEW_13-15-dec/5-date-fix/
+  python make_datefix.py   -> ../../exports/OLD_13-15-dec/5-date-fix/  (version 3; dates are now 13–16 again)
                               WinterCamp-DateFix-Feed-4x5_13-15dec.jpg, -Story-9x16_13-15dec.jpg, -Print-A4_13-15dec.pdf
 
 The old dates are shown struck through in ember, the right ones big in amber, then the three days,
@@ -17,8 +17,10 @@ sys.path.insert(0, str(HERE))
 import make_registration as R                       # noqa: E402  (palette, logos, QR, frieze, page wrapper)
 
 C, x3d = R.C, R.x3d
-OUT = R.ROOT / '04-designs' / 'exports' / 'NEW_13-15-dec' / '5-date-fix'
-TAG = R.TAG
+# Version 3 only (13–15 December, 4 Dec). Pinned so it reproduces those files and never writes into a later version.
+OUT = R.ROOT / '04-designs' / 'exports' / 'OLD_13-15-dec' / '5-date-fix'
+TAG = '_13-15dec'
+PHONE = '22 882 867'
 M = '../../../../03-identity/motifs/'
 OLD = '13 · 14 · 15 · 16 ديسمبر'
 NEW = '13 · 14 · 15'
@@ -83,7 +85,7 @@ def still_open(top, s, qr_px, left_pad):
 <div style="flex:1;text-align:right">
 <div style="font-family:'Reem Kufi';font-weight:700;font-size:{round(32*s)}px;color:{C['sand']}">باقي التفاصيل ما تبدّلتش</div>
 <div style="font-family:Lalezar;font-size:{round(56*s)}px;line-height:1.15;{x3d(C['cream'], C['emberdeep'], max(4, round(6*s)), blur=False)}">التسجيل مازال مفتوح</div>
-<div style="font-weight:700;font-size:{round(27*s)}px;color:{C['cream']};margin-top:{round(6*s)}px">امسح الرمز ولا الرابط في البايو · <span dir="ltr">{R.PHONE}</span></div></div>
+<div style="font-weight:700;font-size:{round(27*s)}px;color:{C['cream']};margin-top:{round(6*s)}px">امسح الرمز ولا الرابط في البايو · <span dir="ltr">{PHONE}</span></div></div>
 {qr_tile(qr_px)}</div>'''
 
 def design(W, H, s, y, qr_px):
