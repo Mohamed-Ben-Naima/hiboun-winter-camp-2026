@@ -1,7 +1,7 @@
 """Film the teaser page into Reels.
 
   python render.py check [t1 t2 ...]   key frames -> _build/check/
-  python render.py                     both variants -> ../../exports/NEW_13-16-dec/3-teaser/
+  python render.py                     both variants -> ../../exports/NEW_13-15-dec/3-teaser/
   python render.py teaser|reveal       one variant
 
 One encoded file per scene (same size, rate and encoder), joined with the concat demuxer,
@@ -14,8 +14,8 @@ from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).resolve().parent
 BUILD = HERE / '_build'
-OUT = HERE.parents[1] / 'exports' / 'NEW_13-16-dec' / '3-teaser'   # with export.py's RELEASE
-TAG = '_13-16dec'                                                   # the camp dates, in every Reel's name
+OUT = HERE.parents[1] / 'exports' / 'NEW_13-15-dec' / '3-teaser'   # with export.py's RELEASE
+TAG = '_13-15dec'                                                   # the camp dates, in every Reel's name
 CHROME = os.environ.get('CHROME', '/usr/bin/google-chrome')
 FPS = 30
 ENC = ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(FPS)]

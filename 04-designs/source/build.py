@@ -10,7 +10,7 @@ The story, top to bottom, in every format:
   3. the departure   — Mahdia: sea, the Cap Afrique lighthouse, a little starfish
   4. the road        — a scout trail (trail-sign chevrons) running from the sea (blue) to the oasis (amber)
   5. the destination — the Djerid arch with the camp photo, stamped with the camp seal
-  6. three chapters  — Sunday 13 نرحل · Monday–Tuesday 14–15 نكتشف · Wednesday 16 نعود (4 days, 3 nights), ending on the scout sign «gone home» ⊙
+  6. three chapters  — Sunday 13 نرحل · Monday 14 نكتشف · Tuesday 15 نعود (3 days, 2 nights), ending on the scout sign «gone home» ⊙
   7. the invitation  — «كونوا جزءًا من الحكاية», the phone and the prices
 Version 1 (no logos, info row) is git tag `poster-v1`.
 """
@@ -167,13 +167,13 @@ def facts(s, top, size=24, left=0, right=0, justify='center'):
     item = lambda ic, t: (f'<span style="display:inline-flex;align-items:center;gap:{p(10)}px">{icon(ic, p(28), C["amber"])}'
                           f'<span>{t}</span></span>')
     return f'''<div style="position:absolute;top:{p(top)}px;left:{p(left)}px;right:{p(right)}px;display:flex;justify-content:{justify};align-items:center;gap:{p(34)}px;font-weight:700;font-size:{p(size)}px;color:{C['cream']};direction:rtl">
-{item('pin','دقاش، توزر')}<span style="width:{p(6)}px;height:{p(6)}px;border-radius:50%;background:{C['amber']}"></span>{item('cal','4 أيام و3 ليالي')}<span style="width:{p(6)}px;height:{p(6)}px;border-radius:50%;background:{C['amber']}"></span>{item('people','فتية وفتيات من 12 إلى 17 سنة')}
+{item('pin','دقاش، توزر')}<span style="width:{p(6)}px;height:{p(6)}px;border-radius:50%;background:{C['amber']}"></span>{item('cal','3 أيام وليلتين')}<span style="width:{p(6)}px;height:{p(6)}px;border-radius:50%;background:{C['amber']}"></span>{item('people','فتية وفتيات من 12 إلى 17 سنة')}
 </div>'''
 
 CHAPTERS = [
     ('الأحد 13 ديسمبر', 'نرحل', 'من بحر المهدية إلى واحة دقاش'),
-    ('14 و15 ديسمبر', 'نكتشف', 'النخيل، الطوب ونجوم الجريد'),
-    ('الأربعاء 16 ديسمبر', 'نعود', 'بحكايات وأصدقاء جدد'),
+    ('الإثنين 14 ديسمبر', 'نكتشف', 'النخيل، الطوب ونجوم الجريد'),
+    ('الثلاثاء 15 ديسمبر', 'نعود', 'بحكايات وأصدقاء جدد'),
 ]
 
 def chapters(s, top, side, verb=46, desc=19, day=21):
@@ -347,8 +347,8 @@ def countdown(U):
 <div style="font-family:Lalezar,sans-serif;font-size:440px;line-height:.95;color:{C['cream']};text-shadow:0 10px 0 {C['ember']}">{{{{days}}}}</div>
 <div style="font-family:Lalezar,sans-serif;font-size:130px;line-height:1;color:{C['cream']}">{{{{unit}}}}</div>
 </div>
-<p style="margin:30px 0 0;font-weight:800;font-size:44px;color:{C['cream']}">مخيم الشتاء · 13 · 14 · 15 · 16 ديسمبر 2026</p>
-<p style="margin:8px 0 0;font-weight:600;font-size:34px;color:{C['sand']}">دقاش، توزر · 4 أيام و3 ليالي · فتية وفتيات من 12 إلى 17 سنة</p>
+<p style="margin:30px 0 0;font-weight:800;font-size:44px;color:{C['cream']}">مخيم الشتاء · 13 · 14 · 15 ديسمبر 2026</p>
+<p style="margin:8px 0 0;font-weight:600;font-size:34px;color:{C['sand']}">دقاش، توزر · 3 أيام وليلتين · فتية وفتيات من 12 إلى 17 سنة</p>
 </div>
 <div style="position:absolute;top:1500px;left:0;right:0;display:flex;justify-content:center">{cta(s,52)}</div>
 {frieze(s,U,56)}{grain(U)}'''

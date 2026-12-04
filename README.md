@@ -6,7 +6,7 @@ Poster version 2 tells the camp as a story: «كان يا مكان… في شت�
 
 | | |
 | --- | --- |
-| **When** | 13 · 14 · 15 · 16 ديسمبر 2026 (Sunday → Wednesday) · 4 days, 3 nights; day 4 is the trip home |
+| **When** | 13 · 14 · 15 ديسمبر 2026 (Sunday → Tuesday) · 3 days, 2 nights; day 3 is the trip home |
 | **Where** | دقاش، توزر — Camping / Espace Badi, Degache oasis |
 | **Who** | فتية وفتيات, 12 to 17 years old |
 | **Price** | 100 د for members (المنخرطين) · 120 د for non-members (لغير المنخرطين) |
@@ -20,13 +20,13 @@ Poster version 2 tells the camp as a story: «كان يا مكان… في شت�
                    graded/ (used in the designs), rejected/, private/ (local only)
 03-identity/       the visual identity: brand book, tokens.json, logos/ (group seal + unit badges),
                    motifs (brick, palms, stars), campaign marks (seal, title lockup), fonts with their licences
-04-designs/        exports/NEW_13-16-dec/  POST THESE: 1-posters, 2-countdown, 3-teaser (Reels, carousel, quiz story)
-                   exports/OLD_12-14-dec/  do not post: the same with the first dates, plus v1-first-design/
-                   source/ scripts that rebuild the posters · teaser/ the teaser's story and scripts
-05-promotion/      campaign calendar 24 Nov → 16 Dec, the teaser plan, posting checklist, Djerid content ideas
+04-designs/        exports/NEW_13-15-dec/  POST THESE: 1-posters, 2-countdown, 3-teaser, 4-registration, 5-date-fix
+                   exports/OLD_13-16-dec/, OLD_12-14-dec/  do not post: earlier dates, plus v1-first-design/
+                   source/ scripts that rebuild the posters · teaser/ the teaser · registration/ registration pack and date fix
+05-promotion/      campaign calendar 24 Nov → 15 Dec, the teaser plan, posting checklist, Djerid content ideas
 ```
 
-Ready to use now: `04-designs/exports/NEW_13-16-dec/`, with posters in `1-posters/`, the countdown 7 → 1 in `2-countdown/`, and the teaser in `3-teaser/`. Every file name ends with its dates (`_13-16dec`). Older versions are in `04-designs/exports/OLD_12-14-dec/`; `04-designs/exports/README.md` maps both.
+Ready to use now: `04-designs/exports/NEW_13-15-dec/`, with the date correction in `5-date-fix/` (post it first), posters in `1-posters/`, the countdown 7 → 1 in `2-countdown/`, the teaser in `3-teaser/` and the registration pack in `4-registration/`. Every file name ends with its dates (`_13-15dec`). Older versions are in `04-designs/exports/OLD_13-16-dec/` and `OLD_12-14-dec/`; `04-designs/exports/README.md` maps them all.
 
 ## Online versions
 

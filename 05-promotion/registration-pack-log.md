@@ -39,6 +39,17 @@ What was done for the registration push, step by step, with sources and licences
 | 3 Dec 16:01–16:08 | Made `NEW_13-16-dec` with `1-posters`, `2-countdown`, `3-teaser`, `4-registration`, and uploaded the two READMEs, 4 posters, 7 countdown stories and the 11 teaser files from GitHub (24 files). |
 | 3 Dec ≈16:06 | The upload into `4-registration` was stopped by the safety check, because my method replaced Drive's file picker. I put the page back to normal and did not try another way. `4-registration` is still empty: the 11 files have to be dragged in from the PC. |
 
+## 4 December: dates back to 13 · 14 · 15 December (3 days, 2 nights)
+
+| When (Tunis) | What |
+| --- | --- |
+| 4 Dec 08:04 | You: the dates are back to 13, 14, 15 December, 3 days and 2 nights; update the new content and make a poster that stresses the fix, since a poster with the old dates was already shared. |
+| 4 Dec 08:05 | Moved `exports/NEW_13-16-dec/` to `exports/OLD_13-16-dec/` (kept as it was), pointed every script to `NEW_13-15-dec` and the `_13-15dec` suffix, and changed the text everywhere: «13 · 14 · 15 ديسمبر», «3 أيام وليلتين», chapters الأحد 13 نرحل · الإثنين 14 نكتشف · الثلاثاء 15 نعود, carousel «3 أيام في الجريد» and «الحكاية في 3 أيام». |
+| 4 Dec 08:06–08:12 | Re-rendered: posters and countdown 7 → 1; the end scenes of the teaser and reveal Reels; the registration posters, carousel, A4 and the whole registration Reel. Copied the undated teaser carousel, quiz story and QR code into the new folder. |
+| 4 Dec 08:08–08:10 | New correction poster «تعديل في التاريخ» (`make_datefix.py`): old dates 13 → 16 struck through in ember, the right ones 13 · 14 · 15 big in amber, the three days, «3 أيام وليلتين», «باقي التفاصيل ما تبدّلتش · التسجيل مازال مفتوح» and the form's QR code. Feed 4:5, story 9:16, A4 PDF; QR checked on all three. |
+| 4 Dec 08:15 | Canvas: new first page «جديد · تعديل التاريخ», the new pages renamed to 13–15 with new media, and a page «قديم · التواريخ 13–16» keeping every 13–16 board. Design system: date samples and chapters updated. Docs and campaign plan updated, with a «Date correction» section (steps, captions, WhatsApp message for families who already registered). |
+| 4 Dec | Not done: Google Drive (the connector still cannot upload, and the browser on your PC is not reachable from this chat right now) and `git pull` on your PC (its shell is not reachable either). |
+
 ## Files made
 
 | Where | What |

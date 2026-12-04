@@ -1,6 +1,6 @@
 """Registration pack: posters and stories that send people to the sign-up form.
 
-  python make_registration.py [names]   -> ../../exports/NEW_13-16-dec/4-registration/
+  python make_registration.py [names]   -> ../../exports/NEW_13-15-dec/4-registration/
 
 Every design carries the QR code of the Google Form (checked with a scanner), the camp facts,
 the phone, and the group's Facebook page and Instagram account. Backgrounds are stills taken
@@ -14,8 +14,8 @@ from playwright.sync_api import sync_playwright
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 BUILD = HERE / '_build'
-OUT = ROOT / '04-designs' / 'exports' / 'NEW_13-16-dec' / '4-registration'
-TAG = '_13-16dec'
+OUT = ROOT / '04-designs' / 'exports' / 'NEW_13-15-dec' / '4-registration'
+TAG = '_13-15dec'
 CHROME = os.environ.get('CHROME', '/usr/bin/google-chrome')
 sys.path.insert(0, str(ROOT / '04-designs' / 'teaser' / 'source'))
 import make_teaser as T            # palette, extruded type, starry ground
@@ -93,7 +93,7 @@ def headline(text, top, size, face=None, side=None, depth=16):
 def ruqaa(text, top, size, color=None):
     return f'<div class="ruqaa" style="top:{top}px;font-size:{size}px;color:{color or C["amber"]}">{text}</div>'
 
-FACTS = ['13 ← 16 ديسمبر', '4 أيام و3 ليالي', 'دقاش، توزر', 'فتية وفتيات · 12–17 سنة']
+FACTS = ['13 ← 15 ديسمبر', '3 أيام وليلتين', 'دقاش، توزر', 'فتية وفتيات · 12–17 سنة']
 
 # ---------------------------------------------------------------- designs (W, H, html)
 
@@ -135,22 +135,22 @@ def carousel():
     pages['Carousel-1'] = (1080, 1350, f'''{photo('hiker', '50% 30%')}
 {logos(40, 120, 100)}
 {ruqaa('شنوّة ينتظرك هالشتاء؟', 820, 72)}
-{headline('4 أيام في الجريد', 920, 170)}
+{headline('3 أيام في الجريد', 920, 170)}
 <div style="position:absolute;top:1160px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:16px;background:{C['cream']};color:{C['night']};font-weight:800;font-size:42px;padding:12px 38px 16px;border-radius:999px;white-space:nowrap">كل التفاصيل · اسحبوا
 <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="{C['ember']}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div>''')
     chapters = [('الأحد 13 ديسمبر', 'نرحل', 'من بحر المهدية إلى واحة دقاش', 'caravan'),
-                ('الإثنين 14 والثلاثاء 15', 'نكتشف', 'النخيل، الطوب ونجوم الجريد', 'palms'),
-                ('الأربعاء 16 ديسمبر', 'نعود', 'بحكايات وأصدقاء جدد', 'campfire')]
+                ('الإثنين 14 ديسمبر', 'نكتشف', 'النخيل، الطوب ونجوم الجريد', 'palms'),
+                ('الثلاثاء 15 ديسمبر', 'نعود', 'بحكايات وأصدقاء جدد', 'campfire')]
     rows = ''.join(f'''<div style="display:flex;align-items:center;gap:28px;background:rgba(246,235,215,.08);border:2px solid rgba(246,235,215,.18);border-radius:28px;padding:18px;direction:rtl">
 <img src="{bg(k)}" alt="" style="width:250px;height:250px;object-fit:cover;border-radius:20px;flex:none">
 <div><div style="font-family:'Reem Kufi';font-weight:700;font-size:32px;color:{C['amber']}">الفصل {('الأول','الثاني','الثالث')[i]} · {d}</div>
 <div style="font-family:Lalezar;font-size:92px;line-height:1.05;color:{C['cream']}">{v}</div>
 <div style="font-size:32px;font-weight:600;color:{C['sand']}">{t}</div></div></div>''' for i, (d, v, t, k) in enumerate(chapters))
     pages['Carousel-2'] = (1080, 1350, f'''{T.end_sky('c2')}
-{headline('الحكاية في 4 أيام', 60, 120, depth=12)}
+{headline('الحكاية في 3 أيام', 60, 120, depth=12)}
 <div style="position:absolute;top:250px;left:56px;right:56px;display:flex;flex-direction:column;gap:26px">{rows}</div>
 {frieze(46)}''')
-    facts = [('المكان', 'دقاش، توزر'), ('التاريخ', '13 ← 16 ديسمبر 2026'), ('المدة', '4 أيام و3 ليالي'),
+    facts = [('المكان', 'دقاش، توزر'), ('التاريخ', '13 ← 15 ديسمبر 2026'), ('المدة', '3 أيام وليلتين'),
              ('لمين؟', 'فتية وفتيات من 12 إلى 17 سنة'), ('الجماعة', 'كشافة ومرشدات فوج هيبون'), ('للاستفسار', f'<span dir="ltr">{PHONE}</span>')]
     cells = ''.join(f'''<div style="background:rgba(246,235,215,.08);border:2px solid rgba(246,235,215,.18);border-radius:24px;padding:20px 26px;direction:rtl">
 <div style="font-family:'Reem Kufi';font-weight:700;font-size:30px;color:{C['amber']}">{k}</div>

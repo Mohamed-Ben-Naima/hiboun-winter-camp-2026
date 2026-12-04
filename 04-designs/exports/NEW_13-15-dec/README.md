@@ -1,7 +1,9 @@
 # NEW — post these
 
-Camp **13 · 14 · 15 · 16 December 2026**: Sunday to Wednesday, 4 days and 3 nights, with the trip home on day 4. Degache, Tozeur.
+Camp **13 · 14 · 15 December 2026**: Sunday to Tuesday, 3 days and 2 nights, with the trip home on day 3 (Tuesday 15). Degache, Tozeur.
 
+- `5-date-fix/` — post this first. «تعديل في التاريخ»: the old dates 13 → 16 struck through, the right ones 13 · 14 · 15 big, the three days, and "registration is still open" with the QR code.
+  - feed post 4:5, story 9:16, and an A4 PDF to stick on posters already up.
 - `1-posters/` — feed post 4:5, story 9:16, A4 PDF for printing, 16:9 video card
 - `2-countdown/` — one story a day: `Countdown-7` on 6 December … `Countdown-1` on 12 December (the last two read 48 and 24 hours)
 - `3-teaser/` — the teaser «من البحر… لوين؟»:

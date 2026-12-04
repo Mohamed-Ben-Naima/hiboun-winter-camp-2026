@@ -5,7 +5,7 @@ from the time alone, so any frame can be checked or re-rendered on its own.
 
   python make_teaser.py            -> _build/teaser.html
   python render.py check           -> _build/check/*.jpg (key frames)
-  python render.py                 -> ../../exports/NEW_13-16-dec/3-teaser/*.mp4
+  python render.py                 -> ../../exports/NEW_13-15-dec/3-teaser/*.mp4
 
 Story (teaser, 15.5 s, loops):
   0.0  Hook     night sea at Mahdia, the lighthouse turning. «من البحر…» then «لوين؟» slams in.
@@ -446,7 +446,7 @@ def page():
     <rect x="12" y="12" width="616" height="276" rx="26" fill="none" stroke="{C['ember']}" stroke-width="14"/>
     <rect x="34" y="34" width="572" height="232" rx="16" fill="none" stroke="{C['ember']}" stroke-width="4"/>
     <text x="320" y="180" text-anchor="middle" font-family="Lalezar" font-size="122" fill="{C['ember']}">دقاش · توزر</text>
-    <text x="320" y="246" text-anchor="middle" font-family="Reem Kufi" font-weight="700" font-size="34" fill="{C['ember']}">13 · 14 · 15 · 16 ديسمبر 2026</text>
+    <text x="320" y="246" text-anchor="middle" font-family="Reem Kufi" font-weight="700" font-size="34" fill="{C['ember']}">13 · 14 · 15 ديسمبر 2026</text>
   </g></svg>'''
     html = f'''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <title>تيزر مخيم الشتاء — من البحر… لوين؟</title>
@@ -497,7 +497,7 @@ def page():
     {end_sky('a')}
     {logos}
     <div class="e-title big" style="{x3d(C['cream'], C['seadeep'], 14)}">مخيم الشتاء</div>
-    <div class="e-date">13 · 14 · 15 · 16 ديسمبر 2026</div>
+    <div class="e-date">13 · 14 · 15 ديسمبر 2026</div>
     <div class="e-soon ruqaa">الحكاية قريب تبدا…</div>
     <div class="e-who">فتية وفتيات · من 12 إلى 17 سنة</div>
     <div class="e-org">فوج هيبون · الكشافة التونسية · جهة المهدية</div>
@@ -507,9 +507,9 @@ def page():
     {end_sky('b')}
     {logos}
     <div class="e-title big" style="{x3d(C['cream'], C['seadeep'], 14)}">مخيم الشتاء</div>
-    <div class="e-date">13 · 14 · 15 · 16 ديسمبر 2026</div>
+    <div class="e-date">13 · 14 · 15 ديسمبر 2026</div>
     <div class="e-place">دقاش، توزر</div>
-    <div class="e-who">4 أيام و3 ليالي · فتية وفتيات من 12 إلى 17 سنة</div>
+    <div class="e-who">3 أيام وليلتين · فتية وفتيات من 12 إلى 17 سنة</div>
     <div class="e-price"><span><b>100</b> د للمنخرطين</span><i></i><span><b>120</b> د لغير المنخرطين</span></div>
     <div class="e-call">للتسجيل <span dir="ltr">22 882 867</span></div>
     <div class="frieze"></div>
