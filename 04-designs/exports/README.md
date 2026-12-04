@@ -21,6 +21,21 @@ Every file name ends with its dates: `_13-15dec` means new; `_13-16dec` and `_12
 
 The teaser carousel, the quiz story and the QR code show no dates, so they have no date in their name; the current copies are in `NEW_13-15-dec/`.
 
+## How versions are kept
+
+The dates are still moving, so every change gets its own folder and **nothing is ever deleted or overwritten**:
+
+1. The current version is always the one folder whose name starts with `NEW_`.
+2. When the dates change, that folder is renamed `OLD_<its dates>` with its files untouched, and the updated content goes into a new `NEW_<new dates>` folder.
+3. If the dates go back to a set that already has a folder, the new one gets a number, for example `NEW_13-16-dec_v4`, and its files end with `_13-16dec-v4`. That way the new files can't be confused with the old ones, even after downloading.
+4. The canvas works the same way: the current version has the «جديد» pages, and each earlier one keeps its own «قديم» page.
+
+| # | Dates | Folder | Current from → to |
+| --- | --- | --- | --- |
+| 1 | 12 · 13 · 14 December | `OLD_12-14-dec/` | first posters → 2 December |
+| 2 | 13 · 14 · 15 · 16 December (4 days, 3 nights) | `OLD_13-16-dec/` | 2 → 4 December |
+| 3 | **13 · 14 · 15 December (3 days, 2 nights)** | **`NEW_13-15-dec/`** | **since 4 December (current)** |
+
 ## When to post (NEW)
 
 | File | When |

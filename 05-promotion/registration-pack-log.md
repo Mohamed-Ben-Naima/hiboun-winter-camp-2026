@@ -48,7 +48,9 @@ What was done for the registration push, step by step, with sources and licences
 | 4 Dec 08:06–08:12 | Re-rendered: posters and countdown 7 → 1; the end scenes of the teaser and reveal Reels; the registration posters, carousel, A4 and the whole registration Reel. Copied the undated teaser carousel, quiz story and QR code into the new folder. |
 | 4 Dec 08:08–08:10 | New correction poster «تعديل في التاريخ» (`make_datefix.py`): old dates 13 → 16 struck through in ember, the right ones 13 · 14 · 15 big in amber, the three days, «3 أيام وليلتين», «باقي التفاصيل ما تبدّلتش · التسجيل مازال مفتوح» and the form's QR code. Feed 4:5, story 9:16, A4 PDF; QR checked on all three. |
 | 4 Dec 08:15 | Canvas: new first page «جديد · تعديل التاريخ», the new pages renamed to 13–15 with new media, and a page «قديم · التواريخ 13–16» keeping every 13–16 board. Design system: date samples and chapters updated. Docs and campaign plan updated, with a «Date correction» section (steps, captions, WhatsApp message for families who already registered). |
-| 4 Dec | Not done: Google Drive (the connector still cannot upload, and the browser on your PC is not reachable from this chat right now) and `git pull` on your PC (its shell is not reachable either). |
+| 4 Dec 16:08 | You: the dates are still going back and forth; keep each updated version in a separate folder and keep the others. Wrote that rule into `04-designs/exports/README.md`, with the history of the three date versions. |
+| 4 Dec ≈16:55 | Your PC: deletion allowed again in the project folder (you approved). The first pull stopped half-way, so I deleted only the files it had just written (71 files) plus its lock file, and pulled again. The PC is at `ec54e63`, with NEW_13-15-dec, OLD_13-16-dec and OLD_12-14-dec side by side. |
+| 4 Dec | Not done: Google Drive (the connector still cannot upload, and the browser on your PC is not reachable from this chat right now) and, until 16:55, `git pull` on your PC. |
 
 ## Files made
 
