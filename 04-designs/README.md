@@ -18,6 +18,7 @@ Version 2 — the story (logos, «كان يا مكان», the trail from Mahdia 
 | `3-teaser/` | | the teaser «من البحر… لوين؟», see `teaser/README.md` |
 | `4-registration/` | | the registration pack «سجّل توّا!», see `registration/README.md` |
 | `5-packing/WinterCamp-Packing-Carousel-1-4x5_13-16dec-v4.jpg` … `-7` | 2160 × 2700 | Packing list carousel «حضّرت جرابتك؟», one post of 7 slides, see `packing/README.md` |
+| `6-places/WinterCamp-Places-Carousel-1-4x5_13-16dec-v4.jpg` … `-7` | 2160 × 2700 | Places carousel «وين باش نمشيو؟», one post of 7 slides, see `places/README.md` |
 
 The seal and the title lockup (transparent PNGs) are in `03-identity/campaign/`.
 

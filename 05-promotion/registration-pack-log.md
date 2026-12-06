@@ -53,6 +53,7 @@ What was done for the registration push, step by step, with sources and licences
 | 4 Dec | Not done: Google Drive (the connector still cannot upload, and the browser on your PC is not reachable from this chat right now) and, until 16:55, `git pull` on your PC. |
 | 6 Dec 21:40–21:58 | Packing list carousel «حضّرت جرابتك؟» (`04-designs/packing/source/make_packing.py`): 7 slides 4:5, notebook page with drawn stickers of the group's 18 items, typos of the group's posters fixed («اللباس», «أدوات الأكل»). Exports in `NEW_13-16-dec_v4/5-packing/` with a caption. |
 | 6 Dec 22:00 | Tidying: `Claude outputs/` (13 files the desktop app saved from chats) holds only exact copies of files already in `exports/`, so it is now ignored by git; nothing deleted. READMEs updated for `5-packing`. |
+| 6 Dec 22:24–22:33 | Places carousel «وين باش نمشيو؟» (`04-designs/places/source/make_places.py`): cover, the camp (فضاء بادي), سيدي بوهلال, الشبيكة, تمغزة, شاق واق, and a map; no days (program not final). 4 photos from Wikimedia Commons (you approved the download), listed with credits in `02-photos/places/SOURCES.md`; the camp photos are yours. The browser downloads are still in your Downloads as `hiboun-place-*.jpg` (copies; you can delete them). |
 
 ## Files made
 
