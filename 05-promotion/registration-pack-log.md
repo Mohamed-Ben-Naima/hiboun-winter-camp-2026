@@ -51,6 +51,8 @@ What was done for the registration push, step by step, with sources and licences
 | 4 Dec 16:08 | You: the dates are still going back and forth; keep each updated version in a separate folder and keep the others. Wrote that rule into `04-designs/exports/README.md`, with the history of the three date versions. |
 | 4 Dec ≈16:55 | Your PC: deletion allowed again in the project folder (you approved). The first pull stopped half-way, so I deleted only the files it had just written (71 files) plus its lock file, and pulled again. The PC is at `ec54e63`, with NEW_13-15-dec, OLD_13-16-dec and OLD_12-14-dec side by side. |
 | 4 Dec | Not done: Google Drive (the connector still cannot upload, and the browser on your PC is not reachable from this chat right now) and, until 16:55, `git pull` on your PC. |
+| 6 Dec 21:40–21:58 | Packing list carousel «حضّرت جرابتك؟» (`04-designs/packing/source/make_packing.py`): 7 slides 4:5, notebook page with drawn stickers of the group's 18 items, typos of the group's posters fixed («اللباس», «أدوات الأكل»). Exports in `NEW_13-16-dec_v4/5-packing/` with a caption. |
+| 6 Dec 22:00 | Tidying: `Claude outputs/` (13 files the desktop app saved from chats) holds only exact copies of files already in `exports/`, so it is now ignored by git; nothing deleted. READMEs updated for `5-packing`. |
 
 ## Files made
 

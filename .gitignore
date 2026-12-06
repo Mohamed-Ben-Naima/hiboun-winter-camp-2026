@@ -10,6 +10,7 @@
 04-designs/source/_build/
 04-designs/teaser/source/_build/
 04-designs/registration/source/_build/
+04-designs/packing/source/_build/
 __pycache__/
 *.pyc
 
@@ -18,3 +19,6 @@ Thumbs.db
 desktop.ini
 .DS_Store
 ~$*
+
+# files the Claude desktop app saves from chats (copies of files already in exports/)
+Claude outputs/
